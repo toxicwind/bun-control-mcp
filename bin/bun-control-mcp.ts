@@ -28,7 +28,7 @@ function bunBin(): string {
 
 function requirePort(name: string): number {
 	const v = process.env[name];
-	if (!v) throw new Error(`${name} required (estate ports.env)`);
+	if (!v) throw new Error(`${name} required (Pens ports.env)`);
 	return Number(v);
 }
 
@@ -216,7 +216,7 @@ const tools: readonly ToolDef[] = [
 	{
 		name: "embed",
 		description:
-			"bge-m3 embeddings via FreeInference (1024-dim, unlimited, free). The estate's DEFAULT embedding lane — never optimize away the embed, classify every candidate. Returns the vector(s) for downstream semantic search.",
+			"bge-m3 embeddings via FreeInference (1024-dim, unlimited, free). The Pens's DEFAULT embedding lane — never optimize away the embed, classify every candidate. Returns the vector(s) for downstream semantic search.",
 		inputSchema: {
 			type: "object",
 			properties: {
